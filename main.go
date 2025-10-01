@@ -10,7 +10,7 @@ import (
 
 type MarineInstituteResponse struct {
 	Table struct {
-		Rows [][]interface{} `json:"rows"`
+		Rows [][]any `json:"rows"`
 	} `json:"table"`
 }
 
