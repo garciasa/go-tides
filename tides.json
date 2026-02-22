@@ -1,0 +1,1930 @@
+[
+  {
+    "BWID": "IENWBWC010_0000_0100",
+    "Label": "Murvagh",
+    "Location": "Donegal",
+    "Easting": 189312.00000000,
+    "Northing": 372975.00000000,
+    "Shape": "0xCE740000010C00000000001C074100000000BCC31641"
+  },
+  {
+    "BWID": "IENWBWC010_0000_0200",
+    "Label": "Rossnowlagh",
+    "Location": "Donegal",
+    "Easting": 186120.00000000,
+    "Northing": 367273.00000000,
+    "Shape": "0xCE740000010C0000000040B8064100000000A46A1641"
+  },
+  {
+    "BWID": "IENWBWC010_0000_0300",
+    "Label": "Mullaghmore Beach",
+    "Location": "Sligo",
+    "Easting": 170950.00000000,
+    "Northing": 356957.00000000,
+    "Shape": "0xCE740000010C0000000030DE04410000000074C91541"
+  },
+  {
+    "BWID": "IENWBWC020_0000_0100",
+    "Label": "Bundoran",
+    "Location": "Donegal",
+    "Easting": 182007.00000000,
+    "Northing": 359383.00000000,
+    "Shape": "0xCE740000010C00000000B8370641000000005CEF1541"
+  },
+  {
+    "BWID": "IENWBWC070_0000_0100",
+    "Label": "Fintra",
+    "Location": "Donegal",
+    "Easting": 168546.00000000,
+    "Northing": 376437.00000000,
+    "Shape": "0xCE740000010C000000001093044100000000D4F91641"
+  },
+  {
+    "BWID": "IENWBWC100_0000_0100",
+    "Label": "Ballyhiernan, Fanad",
+    "Location": "Donegal",
+    "Easting": 218930.00000000,
+    "Northing": 444800.00000000,
+    "Shape": "0xCE740000010C0000000090B90A410000000000261B41"
+  },
+  {
+    "BWID": "IENWBWC100_0000_0200",
+    "Label": "Drumnatinny",
+    "Location": "Donegal",
+    "Easting": 194472.00000000,
+    "Northing": 435095.00000000,
+    "Shape": "0xCE740000010C0000000040BD0741000000005C8E1A41"
+  },
+  {
+    "BWID": "IENWBWC100_0000_0300",
+    "Label": "Magheraroarty",
+    "Location": "Donegal",
+    "Easting": 189110.00080000,
+    "Northing": 433210.00250000,
+    "Shape": "0xCE740000010C206EA301B0150741205C8F02E8701A41"
+  },
+  {
+    "BWID": "IENWBWC120_0000_0100",
+    "Label": "Naran",
+    "Location": "Donegal",
+    "Easting": 171092.00000000,
+    "Northing": 399292.00000000,
+    "Shape": "0xCE740000010C00000000A0E2044100000000F05E1841"
+  },
+  {
+    "BWID": "IENWBWC120_0000_0200",
+    "Label": "Dooey",
+    "Location": "Donegal",
+    "Easting": 174910.00190000,
+    "Northing": 402930.00100000,
+    "Shape": "0xCE740000010CA025E403F0590541E0240601C8971841"
+  },
+  {
+    "BWID": "IENWBWC160_0000_0100",
+    "Label": "Portarthur, Derrybeg",
+    "Location": "Donegal",
+    "Easting": 179962.00000000,
+    "Northing": 428121.00000000,
+    "Shape": "0xCE740000010C00000000D0F705410000000064211A41"
+  },
+  {
+    "BWID": "IENWBWC160_0000_0200",
+    "Label": "Carrickfinn",
+    "Location": "Donegal",
+    "Easting": 177786.00000000,
+    "Northing": 421728.00000000,
+    "Shape": "0xCE740000010C00000000D0B305410000000080BD1941"
+  },
+  {
+    "BWID": "IENWBWC190_0000_0100",
+    "Label": "Downings",
+    "Location": "Donegal",
+    "Easting": 210126.00000000,
+    "Northing": 438434.00000000,
+    "Shape": "0xCE740000010C0000000070A609410000000088C21A41"
+  },
+  {
+    "BWID": "IENWBWC190_0000_0200",
+    "Label": "Marble Hill",
+    "Location": "Donegal",
+    "Easting": 206473.00000000,
+    "Northing": 436636.00000000,
+    "Shape": "0xCE740000010C00000000483409410000000070A61A41"
+  },
+  {
+    "BWID": "IENWBWC190_0000_0300",
+    "Label": "Portnablagh",
+    "Location": "Donegal",
+    "Easting": 204684.00000000,
+    "Northing": 437103.00000000,
+    "Shape": "0xCE740000010C0000000060FC084100000000BCAD1A41"
+  },
+  {
+    "BWID": "IENWBWC190_0000_0400",
+    "Label": "Killahoey",
+    "Location": "Donegal",
+    "Easting": 203076.00000000,
+    "Northing": 437766.00000000,
+    "Shape": "0xCE740000010C0000000020CA08410000000018B81A41"
+  },
+  {
+    "BWID": "IENWBWC220_0000_0100",
+    "Label": "Lisfannon",
+    "Location": "Donegal",
+    "Easting": 233152.00000000,
+    "Northing": 427927.00000000,
+    "Shape": "0xCE740000010C0000000000760C41000000005C1E1A41"
+  },
+  {
+    "BWID": "IENWBWC220_0000_0200",
+    "Label": "Rathmullan",
+    "Location": "Donegal",
+    "Easting": 230071.00000000,
+    "Northing": 427806.00000000,
+    "Shape": "0xCE740000010C00000000B8150C4100000000781C1A41"
+  },
+  {
+    "BWID": "IENWBWC220_0000_0300",
+    "Label": "Portsalon",
+    "Location": "Donegal",
+    "Easting": 225049.00000000,
+    "Northing": 438268.00000000,
+    "Shape": "0xCE740000010C00000000C8780B4100000000F0BF1A41"
+  },
+  {
+    "BWID": "IENWBWC230_0000_0100",
+    "Label": "Stroove",
+    "Location": "Donegal",
+    "Easting": 268283.00000000,
+    "Northing": 442783.00000000,
+    "Shape": "0xCE740000010C00000000EC5F1041000000007C061B41"
+  },
+  {
+    "BWID": "IENWBWC230_0000_0200",
+    "Label": "Culdaff",
+    "Location": "Donegal",
+    "Easting": 254278.00000000,
+    "Northing": 450007.00000000,
+    "Shape": "0xCE740000010C00000000300A0F41000000005C771B41"
+  },
+  {
+    "BWID": "IENWBWT220_0400_0100",
+    "Label": "Lady's Bay, Buncrana",
+    "Location": "Donegal",
+    "Easting": 234270.00000000,
+    "Northing": 431711.00000000,
+    "Shape": "0xCE740000010C00000000F0980C41000000007C591A41"
+  },
+  {
+    "BWID": "IENBBWC025_0000_0100",
+    "Label": "Seapoint",
+    "Location": "Louth",
+    "Easting": 316021.00000000,
+    "Northing": 279921.00000000,
+    "Shape": "0xCE740000010C00000000D449134100000000C4151141"
+  },
+  {
+    "BWID": "IENBBWC025_0000_0200",
+    "Label": "Clogherhead",
+    "Location": "Louth",
+    "Easting": 316409.00000000,
+    "Northing": 283213.00000000,
+    "Shape": "0xCE740000010C00000000E44F13410000000034491141"
+  },
+  {
+    "BWID": "IENBBWC025_0000_0300",
+    "Label": "Port, Lurganboy",
+    "Location": "Louth",
+    "Easting": 314791.00000000,
+    "Northing": 287787.00000000,
+    "Shape": "0xCE740000010C000000009C36134100000000AC901141"
+  },
+  {
+    "BWID": "IENBBWC040_0000_0100",
+    "Label": "Shelling Hill/Templetown",
+    "Location": "Louth",
+    "Easting": 321594.00000000,
+    "Northing": 305113.00000000,
+    "Shape": "0xCE740000010C00000000E8A0134100000000649F1241"
+  },
+  {
+    "BWID": "IEEABWC020_0000_0700",
+    "Label": "Laytown/Bettystown",
+    "Location": "Meath",
+    "Easting": 316460.00000000,
+    "Northing": 273740.00000000,
+    "Shape": "0xCE740000010C00000000B05013410000000030B51041"
+  },
+  {
+    "BWID": "IEEABWC090_0000_0200",
+    "Label": "Merrion Strand",
+    "Location": "Dublin",
+    "Easting": 319763.00030000,
+    "Northing": 231044.01130000,
+    "Shape": "0xCE740000010CB0A44E004C8413414074241720340C41"
+  },
+  {
+    "BWID": "IEEABWC090_0000_0300",
+    "Label": "Sandymount Strand",
+    "Location": "Dublin",
+    "Easting": 319550.00000000,
+    "Northing": 232033.00000000,
+    "Shape": "0xCE740000010C00000000F88013410000000008530C41"
+  },
+  {
+    "BWID": "IEEABWC090_0000_0400",
+    "Label": "Dollymount Strand",
+    "Location": "Dublin",
+    "Easting": 323291.00000000,
+    "Northing": 236691.00000000,
+    "Shape": "0xCE740000010C000000006CBB13410000000098E40C41"
+  },
+  {
+    "BWID": "IEEABWC100_0000_0100",
+    "Label": "Silver Strand",
+    "Location": "Wicklow",
+    "Easting": 333663.00000000,
+    "Northing": 190987.00000000,
+    "Shape": "0xCE740000010C000000007C5D14410000000058500741"
+  },
+  {
+    "BWID": "IEEABWC100_0000_0200",
+    "Label": "Greystones South",
+    "Location": "Wicklow",
+    "Easting": 330000.00000000,
+    "Northing": 211980.00000000,
+    "Shape": "0xCE740000010C00000000402414410000000060E00941"
+  },
+  {
+    "BWID": "IEEABWC100_0000_0300",
+    "Label": "Bray South Promenade",
+    "Location": "Wicklow",
+    "Easting": 327295.00010000,
+    "Northing": 218538.00000000,
+    "Shape": "0xCE740000010CE0361A00FCF913410000000050AD0A41"
+  },
+  {
+    "BWID": "IEEABWC140_0000_0100",
+    "Label": "Clogga",
+    "Location": "Wicklow",
+    "Easting": 325233.00000000,
+    "Northing": 169459.00000000,
+    "Shape": "0xCE740000010C00000000C4D913410000000098AF0441"
+  },
+  {
+    "BWID": "IEEABWC140_0000_0200",
+    "Label": "Brittas Bay South",
+    "Location": "Wicklow",
+    "Easting": 330650.00000000,
+    "Northing": 182470.00000000,
+    "Shape": "0xCE740000010C00000000682E14410000000030460641"
+  },
+  {
+    "BWID": "IEEABWC140_0000_0300",
+    "Label": "Brittas Bay North",
+    "Location": "Wicklow",
+    "Easting": 330865.00000000,
+    "Northing": 182983.00000000,
+    "Shape": "0xCE740000010C00000000C43114410000000038560641"
+  },
+  {
+    "BWID": "IEEABWL07_274_0100",
+    "Label": "The Cut, Lough Lene",
+    "Location": "Westmeath",
+    "Easting": 253215.00000000,
+    "Northing": 268022.00000000,
+    "Shape": "0xCE740000010C00000000F8E80E4100000000D85B1041"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0100",
+    "Label": "Rosslare Strand",
+    "Location": "Wexford",
+    "Easting": 310265.00000000,
+    "Northing": 114690.00000000,
+    "Shape": "0xCE740000010C00000000E4EF1241000000002000FC40"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0200",
+    "Label": "Curracloe",
+    "Location": "Wexford",
+    "Easting": 311568.00000000,
+    "Northing": 127515.00000000,
+    "Shape": "0xCE740000010C000000004004134100000000B021FF40"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0250",
+    "Label": "Ballinesker",
+    "Location": "Wexford",
+    "Easting": 311843.00000000,
+    "Northing": 128776.00000000,
+    "Shape": "0xCE740000010C000000008C081341000000008070FF40"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0300",
+    "Label": "Morriscastle",
+    "Location": "Wexford",
+    "Easting": 319664.00000000,
+    "Northing": 141674.00000000,
+    "Shape": "0xCE740000010C00000000C082134100000000504B0141"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0400",
+    "Label": "Courtown, North Beach",
+    "Location": "Wexford",
+    "Easting": 320142.00000000,
+    "Northing": 156616.00000000,
+    "Shape": "0xCE740000010C00000000388A134100000000401E0341"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0500",
+    "Label": "Ballymoney, North Beach",
+    "Location": "Wexford",
+    "Easting": 321720.00000000,
+    "Northing": 160261.00000000,
+    "Shape": "0xCE740000010C00000000E0A213410000000028900341"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0100",
+    "Label": "Ardmore Beach",
+    "Location": "Waterford",
+    "Easting": 219200.00000000,
+    "Northing": 78000.00000000,
+    "Shape": "0xCE740000010C0000000000C20A4100000000000BF340"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0200",
+    "Label": "Bunmahon Beach",
+    "Location": "Waterford",
+    "Easting": 243400.00000000,
+    "Northing": 98600.00000000,
+    "Shape": "0xCE740000010C0000000040B60D41000000008012F840"
+  },
+  {
+    "BWID": "IESEBWC100_0000_0100",
+    "Label": "Counsellors' Strand, Dunmore East",
+    "Location": "Waterford",
+    "Easting": 269100.00000000,
+    "Northing": 100850.00000000,
+    "Shape": "0xCE740000010C00000000B06C104100000000209FF840"
+  },
+  {
+    "BWID": "IESEBWC100_0000_0200",
+    "Label": "Dunmore Strand, Dunmore East",
+    "Location": "Waterford",
+    "Easting": 268900.00000000,
+    "Northing": 100700.00000000,
+    "Shape": "0xCE740000010C000000009069104100000000C095F840"
+  },
+  {
+    "BWID": "IESEBWC110_0000_0100",
+    "Label": "Tramore Beach",
+    "Location": "Waterford",
+    "Easting": 258600.00000000,
+    "Northing": 101000.00000000,
+    "Shape": "0xCE740000010C0000000040910F410000000080A8F840"
+  },
+  {
+    "BWID": "IESEBWC140_0000_0100",
+    "Label": "Clonea Beach",
+    "Location": "Waterford",
+    "Easting": 231500.00000000,
+    "Northing": 93900.00000000,
+    "Shape": "0xCE740000010C0000000060420C4100000000C0ECF640"
+  },
+  {
+    "BWID": "IESEBWT100_0100_0100",
+    "Label": "Duncannon",
+    "Location": "Wexford",
+    "Easting": 272939.00000000,
+    "Northing": 108050.00000000,
+    "Shape": "0xCE740000010C00000000ACA81041000000002061FA40"
+  },
+  {
+    "BWID": "IESHBWC040_0000_0100",
+    "Label": "Ballyheigue",
+    "Location": "Kerry",
+    "Easting": 74815.00000000,
+    "Northing": 127728.00000000,
+    "Shape": "0xCE740000010C00000000F043F24000000000002FFF40"
+  },
+  {
+    "BWID": "IESHBWC040_0000_0200",
+    "Label": "Banna Strand",
+    "Location": "Kerry",
+    "Easting": 74791.00000000,
+    "Northing": 122290.00000000,
+    "Shape": "0xCE740000010C000000007042F2400000000020DBFD40"
+  },
+  {
+    "BWID": "IESHBWC040_0000_0250",
+    "Label": "Fenit",
+    "Location": "Kerry",
+    "Easting": 72627.00000000,
+    "Northing": 115351.00000000,
+    "Shape": "0xCE740000010C0000000030BBF140000000007029FC40"
+  },
+  {
+    "BWID": "IESHBWC040_0000_0300",
+    "Label": "Castlegregory",
+    "Location": "Kerry",
+    "Easting": 62706.00000000,
+    "Northing": 114014.00000000,
+    "Shape": "0xCE740000010C00000000409EEE4000000000E0D5FB40"
+  },
+  {
+    "BWID": "IESHBWC040_0000_0400",
+    "Label": "Maharabeg",
+    "Location": "Kerry",
+    "Easting": 61899.00000000,
+    "Northing": 115678.00000000,
+    "Shape": "0xCE740000010C000000006039EE4000000000E03DFC40"
+  },
+  {
+    "BWID": "IESHBWC060_0000_0100",
+    "Label": "Cappagh Pier, Kilrush",
+    "Location": "Clare",
+    "Easting": 98517.00000000,
+    "Northing": 154025.00000000,
+    "Shape": "0xCE740000010C00000000500DF8400000000048CD0241"
+  },
+  {
+    "BWID": "IESHBWC060_0000_0200",
+    "Label": "Ballybunnion North",
+    "Location": "Kerry",
+    "Easting": 86033.00000000,
+    "Northing": 141512.00000000,
+    "Shape": "0xCE740000010C000000001001F5400000000040460141"
+  },
+  {
+    "BWID": "IESHBWC060_0000_0300",
+    "Label": "Ballybunnion South",
+    "Location": "Kerry",
+    "Easting": 85819.00000000,
+    "Northing": 141200.00000000,
+    "Shape": "0xCE740000010C00000000B0F3F44000000000803C0141"
+  },
+  {
+    "BWID": "IESHBWC070_0000_0100",
+    "Label": "Fanore",
+    "Location": "Clare",
+    "Easting": 113693.00000000,
+    "Northing": 208429.00000000,
+    "Shape": "0xCE740000010C00000000D0C1FB400000000068710941"
+  },
+  {
+    "BWID": "IESHBWC070_0000_0200",
+    "Label": "White Strand, Miltown Malbay",
+    "Location": "Clare",
+    "Easting": 103824.00000000,
+    "Northing": 180627.00000000,
+    "Shape": "0xCE740000010C000000000059F94000000000980C0641"
+  },
+  {
+    "BWID": "IESHBWC070_0000_0300",
+    "Label": "Spanish Point",
+    "Location": "Clare",
+    "Easting": 103362.00000000,
+    "Northing": 177722.00000000,
+    "Shape": "0xCE740000010C00000000203CF94000000000D0B10541"
+  },
+  {
+    "BWID": "IESHBWC070_0000_0400",
+    "Label": "Kilkee",
+    "Location": "Clare",
+    "Easting": 88447.00000000,
+    "Northing": 160053.00000000,
+    "Shape": "0xCE740000010C00000000F097F54000000000A8890341"
+  },
+  {
+    "BWID": "IESHBWC080_0000_0100",
+    "Label": "White Strand, Doonbeg",
+    "Location": "Clare",
+    "Easting": 95455.00000000,
+    "Northing": 167415.00000000,
+    "Shape": "0xCE740000010C00000000F04DF74000000000B86F0441"
+  },
+  {
+    "BWID": "IESHBWC100_0000_0100",
+    "Label": "Lahinch",
+    "Location": "Clare",
+    "Easting": 109291.00000000,
+    "Northing": 187776.00000000,
+    "Shape": "0xCE740000010C00000000B0AEFA400000000000EC0641"
+  },
+  {
+    "BWID": "IESHBWL25_188_0100",
+    "Label": "Lilliput, Lough Ennel",
+    "Location": "Westmeath",
+    "Easting": 237653.00000000,
+    "Northing": 244415.00000000,
+    "Shape": "0xCE740000010C00000000A8020D4100000000F8D50D41"
+  },
+  {
+    "BWID": "IESHBWL25_191a_0100",
+    "Label": "Bathing Place at Portumna",
+    "Location": "Galway",
+    "Easting": 185949.00000000,
+    "Northing": 203493.00000000,
+    "Shape": "0xCE740000010C00000000E8B206410000000028D70841"
+  },
+  {
+    "BWID": "IESHBWL25_191a_0200",
+    "Label": "Mountshannon, Lough Derg",
+    "Location": "Clare",
+    "Easting": 171256.00000000,
+    "Northing": 186547.00000000,
+    "Shape": "0xCE740000010C00000000C0E704410000000098C50641"
+  },
+  {
+    "BWID": "IESHBWL25_191a_0300",
+    "Label": "Ballycuggeran",
+    "Location": "Clare",
+    "Easting": 168753.00000000,
+    "Northing": 176378.00000000,
+    "Shape": "0xCE740000010C000000008899044100000000D0870541"
+  },
+  {
+    "BWID": "IESHBWL26_624_0100",
+    "Label": "Keeldra Lough",
+    "Location": "Leitrim",
+    "Easting": 214971.00000000,
+    "Northing": 296640.00000000,
+    "Shape": "0xCE740000010C00000000D83D0A4100000000001B1241"
+  },
+  {
+    "BWID": "IESHBWL26_703_0100",
+    "Label": "Portnashangan, Lough Owel",
+    "Location": "Westmeath",
+    "Easting": 241920.99995000,
+    "Northing": 258534.99999200,
+    "Shape": "0xCE740000010C0000000008880D4100000000388F0F41"
+  },
+  {
+    "BWID": "IESHBWL27_72_0100",
+    "Label": "Ballyallia Lake, Ennis",
+    "Location": "Clare",
+    "Easting": 134654.00000000,
+    "Northing": 180870.00000000,
+    "Shape": "0xCE740000010C00000000F06F00410000000030140641"
+  },
+  {
+    "BWID": "IESWBWC010_0000_0100",
+    "Label": "Tragumna",
+    "Location": "Cork",
+    "Easting": 112150.00000000,
+    "Northing": 28340.00000000,
+    "Shape": "0xCE740000010C000000006061FB400000000000ADDB40"
+  },
+  {
+    "BWID": "IESWBWC020_0000_0100",
+    "Label": "Redbarn",
+    "Location": "Cork",
+    "Easting": 208931.00000000,
+    "Northing": 74635.00000000,
+    "Shape": "0xCE740000010C000000001881094100000000B038F240"
+  },
+  {
+    "BWID": "IESWBWC020_0000_0200",
+    "Label": "Youghal, Claycastle",
+    "Location": "Cork",
+    "Easting": 209955.00000000,
+    "Northing": 75650.00000000,
+    "Shape": "0xCE740000010CA033A2B418A109410024287E2278F240"
+  },
+  {
+    "BWID": "IESWBWC020_0000_0300",
+    "Label": "Youghal Front Strand Beach",
+    "Location": "Cork",
+    "Easting": 210550.00000000,
+    "Northing": 76200.00000000,
+    "Shape": "0xCE740000010C00000000B0B3094100000000809AF240"
+  },
+  {
+    "BWID": "IESWBWC040_0000_0100",
+    "Label": "Garryvoe",
+    "Location": "Cork",
+    "Easting": 199890.00000000,
+    "Northing": 67220.00000000,
+    "Shape": "0xCE740000010C0000000090660841000000004069F040"
+  },
+  {
+    "BWID": "IESWBWC050_0000_0100",
+    "Label": "Fountainstown",
+    "Location": "Cork",
+    "Easting": 178620.00000000,
+    "Northing": 58030.00000000,
+    "Shape": "0xCE740000010C00000000E0CD054100000000C055EC40"
+  },
+  {
+    "BWID": "IESWBWC090_0000_0100",
+    "Label": "Coolmaine",
+    "Location": "Cork",
+    "Easting": 153930.00000000,
+    "Northing": 43790.00000000,
+    "Shape": "0xCE740000010C0000000050CA024100000000C061E540"
+  },
+  {
+    "BWID": "IESWBWC090_0000_0200",
+    "Label": "Garretstown",
+    "Location": "Cork",
+    "Easting": 159935.00000000,
+    "Northing": 43408.00000000,
+    "Shape": "0xCE740000010C00000000F8850341000000000032E540"
+  },
+  {
+    "BWID": "IESWBWC090_0000_0300",
+    "Label": "Garrylucas, White Strand",
+    "Location": "Cork",
+    "Easting": 160627.00000000,
+    "Northing": 43157.00000000,
+    "Shape": "0xCE740000010C00000000989B034100000000A012E540"
+  },
+  {
+    "BWID": "IESWBWC100_0000_0100",
+    "Label": "Inchydoney",
+    "Location": "Cork",
+    "Easting": 140190.00000000,
+    "Northing": 38330.00000000,
+    "Shape": "0xCE740000010C00000000F01C01410000000040B7E240"
+  },
+  {
+    "BWID": "IESWBWC110_0000_0100",
+    "Label": "Warren, Cregane Strand",
+    "Location": "Cork",
+    "Easting": 129788.00000000,
+    "Northing": 35117.00000000,
+    "Shape": "0xCE740000010C00000000C0AFFF4000000000A025E140"
+  },
+  {
+    "BWID": "IESWBWC110_0000_0200",
+    "Label": "Owenahincha, Little Island Strand",
+    "Location": "Cork",
+    "Easting": 131217.00000000,
+    "Northing": 34939.00000000,
+    "Shape": "0xCE740000010C000000008804004100000000600FE140"
+  },
+  {
+    "BWID": "IESWBWC150_0000_0100",
+    "Label": "Doire Fhíonáin (Derrynane)",
+    "Location": "Kerry",
+    "Easting": 52411.00000000,
+    "Northing": 58395.00000000,
+    "Shape": "0xCE740000010C000000006097E940000000006083EC40"
+  },
+  {
+    "BWID": "IESWBWC150_0000_0200",
+    "Label": "Barley Cove",
+    "Location": "Cork",
+    "Easting": 76578.00000000,
+    "Northing": 25183.00000000,
+    "Shape": "0xCE740000010C0000000020B2F24000000000C097D840"
+  },
+  {
+    "BWID": "IESWBWC200_0000_0100",
+    "Label": "Baile an Sceilg (Ballinskelligs)",
+    "Location": "Kerry",
+    "Easting": 43471.00000000,
+    "Northing": 65622.00000000,
+    "Shape": "0xCE740000010C00000000E039E540000000006005F040"
+  },
+  {
+    "BWID": "IESWBWC200_0000_0200",
+    "Label": "Trá na hUíne (Inny Strand, Waterville)",
+    "Location": "Kerry",
+    "Easting": 47900.00000000,
+    "Northing": 67500.00000000,
+    "Shape": "0xCE740000010C000000008063E74000000000C07AF040"
+  },
+  {
+    "BWID": "IESWBWC220_0000_0100",
+    "Label": "White Strand, Caherciveen",
+    "Location": "Kerry",
+    "Easting": 43527.00000000,
+    "Northing": 79233.00000000,
+    "Shape": "0xCE740000010C00000000E040E540000000001058F340"
+  },
+  {
+    "BWID": "IESWBWC230_0000_0100",
+    "Label": "Fionntrá (Ventry)",
+    "Location": "Kerry",
+    "Easting": 38220.00000000,
+    "Northing": 100201.00000000,
+    "Shape": "0xCE740000010C0000000080A9E240000000009076F840"
+  },
+  {
+    "BWID": "IESWBWC230_0000_0200",
+    "Label": "Inch",
+    "Location": "Kerry",
+    "Easting": 64269.00000000,
+    "Northing": 100027.00000000,
+    "Shape": "0xCE740000010C00000000A061EF4000000000B06BF840"
+  },
+  {
+    "BWID": "IESWBWC230_0000_0300",
+    "Label": "Rossbeigh, White Strand",
+    "Location": "Kerry",
+    "Easting": 64443.00000000,
+    "Northing": 91783.00000000,
+    "Shape": "0xCE740000010C000000006077EF40000000007068F640"
+  },
+  {
+    "BWID": "IESWBWC230_0000_0400",
+    "Label": "Kells",
+    "Location": "Kerry",
+    "Easting": 55613.00000000,
+    "Northing": 88007.00000000,
+    "Shape": "0xCE740000010C00000000A027EB4000000000707CF540"
+  },
+  {
+    "BWID": "IEWEBWC010_0000_0100",
+    "Label": "Trá Chaladh Fínis, Carna",
+    "Location": "Galway",
+    "Easting": 81211.00000000,
+    "Northing": 229313.00000000,
+    "Shape": "0xCE740000010C00000000B0D3F3400000000008FE0B41"
+  },
+  {
+    "BWID": "IEWEBWC010_0000_0200",
+    "Label": "Cill Mhuirbhigh, Inis Mór",
+    "Location": "Galway",
+    "Easting": 82978.00000000,
+    "Northing": 210420.00000000,
+    "Shape": "0xCE740000010C000000002042F44000000000A0AF0941"
+  },
+  {
+    "BWID": "IEWEBWC010_0000_0250",
+    "Label": "Trá Inis Oirr (Main Beach)",
+    "Location": "Galway",
+    "Easting": 98210.00000000,
+    "Northing": 202750.00000000,
+    "Shape": "0xCE740000010C0000000020FAF74000000000F0BF0841"
+  },
+  {
+    "BWID": "IEWEBWC010_0000_0300",
+    "Label": "An Trá Mór, Coill Rua, Indreabhán",
+    "Location": "Galway",
+    "Easting": 109500.00000000,
+    "Northing": 222000.00000000,
+    "Shape": "0xCE740000010C00000000C0BBFA400000000080190B41"
+  },
+  {
+    "BWID": "IEWEBWC010_0000_0400",
+    "Label": "Trá na mBan, An Spidéal",
+    "Location": "Galway",
+    "Easting": 113500.00000000,
+    "Northing": 222180.00000000,
+    "Shape": "0xCE740000010C00000000C0B5FB4000000000201F0B41"
+  },
+  {
+    "BWID": "IEWEBWC100_0000_0100",
+    "Label": "Trá na bhForbacha, Na Forbacha",
+    "Location": "Galway",
+    "Easting": 118250.00000000,
+    "Northing": 222570.00000000,
+    "Shape": "0xCE740000010C00000000A0DEFC4000000000502B0B41"
+  },
+  {
+    "BWID": "IEWEBWC110_0000_0100",
+    "Label": "Bishopsquarter",
+    "Location": "Clare",
+    "Easting": 124690.00000000,
+    "Northing": 209880.00000000,
+    "Shape": "0xCE740000010C000000002071FE4000000000C09E0941"
+  },
+  {
+    "BWID": "IEWEBWC160_0000_0100",
+    "Label": "Traught, Kinvara",
+    "Location": "Galway",
+    "Easting": 133970.00000000,
+    "Northing": 213821.00000000,
+    "Shape": "0xCE740000010C00000000905A004100000000E8190A41"
+  },
+  {
+    "BWID": "IEWEBWC170_0000_0100",
+    "Label": "Silverstrand Beach",
+    "Location": "Galway",
+    "Easting": 124854.00000000,
+    "Northing": 222723.00000000,
+    "Shape": "0xCE740000010C00000000607BFE400000000018300B41"
+  },
+  {
+    "BWID": "IEWEBWC170_0000_0200",
+    "Label": "Salthill Beach",
+    "Location": "Galway",
+    "Easting": 127151.00000000,
+    "Northing": 223210.00000000,
+    "Shape": "0xCE740000010C00000000F00AFF4000000000503F0B41"
+  },
+  {
+    "BWID": "IEWEBWC200_0000_0100",
+    "Label": "Trá an Dóilín, An Ceathrú Rua",
+    "Location": "Galway",
+    "Easting": 91259.00000000,
+    "Northing": 223050.00000000,
+    "Shape": "0xCE740000010C00000000B047F64000000000503A0B41"
+  },
+  {
+    "BWID": "IEWEBWC230_0000_0100",
+    "Label": "Goirtín, Cloch na Rón",
+    "Location": "Galway",
+    "Easting": 69630.00000000,
+    "Northing": 238000.00000000,
+    "Shape": "0xCE740000010C00000000E0FFF04000000000800D0D41"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0100",
+    "Label": "Keem Beach, Achill Island",
+    "Location": "Mayo",
+    "Easting": 56089.00000000,
+    "Northing": 304134.00000000,
+    "Shape": "0xCE740000010C000000002063EB400000000018901241"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0200",
+    "Label": "Keel Beach, Achill Island",
+    "Location": "Mayo",
+    "Easting": 63761.00000000,
+    "Northing": 304492.00000000,
+    "Shape": "0xCE740000010C000000002022EF4000000000B0951241"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0300",
+    "Label": "Dooega Beach, Achill Island",
+    "Location": "Mayo",
+    "Easting": 67320.00000000,
+    "Northing": 298696.00000000,
+    "Shape": "0xCE740000010C00000000806FF04000000000203B1241"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0350",
+    "Label": "Carrowniskey, Louisburgh",
+    "Location": "Mayo",
+    "Easting": 75066.00000000,
+    "Northing": 277833.00000000,
+    "Shape": "0xCE740000010C00000000A053F2400000000024F51041"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0400",
+    "Label": "Louisburgh, Silver Strand",
+    "Location": "Mayo",
+    "Easting": 75157.00000000,
+    "Northing": 268000.00000000,
+    "Shape": "0xCE740000010C000000005059F24000000000805B1041"
+  },
+  {
+    "BWID": "IEWEBWC340_0000_0100",
+    "Label": "Clare Island, Louisburgh",
+    "Location": "Mayo",
+    "Easting": 71405.00000000,
+    "Northing": 285214.00000000,
+    "Shape": "0xCE740000010C00000000D06EF1400000000078681141"
+  },
+  {
+    "BWID": "IEWEBWC340_0000_0200",
+    "Label": "Mulranny Beach",
+    "Location": "Mayo",
+    "Easting": 82729.00000000,
+    "Northing": 295659.00000000,
+    "Shape": "0xCE740000010C000000009032F44000000000AC0B1241"
+  },
+  {
+    "BWID": "IEWEBWC340_0000_0300",
+    "Label": "Old Head Beach, Louisburgh",
+    "Location": "Mayo",
+    "Easting": 83456.00000000,
+    "Northing": 282278.00000000,
+    "Shape": "0xCE740000010C000000000060F44000000000983A1141"
+  },
+  {
+    "BWID": "IEWEBWC340_0000_0400",
+    "Label": "Carrowmore Beach, Louisburgh",
+    "Location": "Mayo",
+    "Easting": 79753.00000000,
+    "Northing": 281689.00000000,
+    "Shape": "0xCE740000010C000000009078F3400000000064311141"
+  },
+  {
+    "BWID": "IEWEBWC350_0000_0100",
+    "Label": "Bertra Beach, Murrisk",
+    "Location": "Mayo",
+    "Easting": 90566.00000000,
+    "Northing": 283458.00000000,
+    "Shape": "0xCE740000010C00000000601CF64000000000084D1141"
+  },
+  {
+    "BWID": "IEWEBWC360_0000_0100",
+    "Label": "Mullaghroe Beach, Belmullet",
+    "Location": "Mayo",
+    "Easting": 64411.00000000,
+    "Northing": 323055.00000000,
+    "Shape": "0xCE740000010C000000006073EF4000000000BCB71341"
+  },
+  {
+    "BWID": "IEWEBWC360_0000_0200",
+    "Label": "Elly Bay, Belmullet",
+    "Location": "Mayo",
+    "Easting": 63715.00000000,
+    "Northing": 325656.00000000,
+    "Shape": "0xCE740000010C00000000601CEF400000000060E01341"
+  },
+  {
+    "BWID": "IEWEBWC360_0000_0300",
+    "Label": "Golden Strand, Achill Island",
+    "Location": "Mayo",
+    "Easting": 69296.00000000,
+    "Northing": 309054.00000000,
+    "Shape": "0xCE740000010C0000000000EBF04000000000F8DC1241"
+  },
+  {
+    "BWID": "IEWEBWC360_0000_0400",
+    "Label": "Dugort Beach, Achill Island",
+    "Location": "Mayo",
+    "Easting": 67359.00000000,
+    "Northing": 308942.00000000,
+    "Shape": "0xCE740000010C00000000F071F0400000000038DB1241"
+  },
+  {
+    "BWID": "IEWEBWC400_0000_0100",
+    "Label": "Rinroe Beach, Carrowtigue",
+    "Location": "Mayo",
+    "Easting": 80067.00000000,
+    "Northing": 340811.00000000,
+    "Shape": "0xCE740000010C00000000308CF340000000002CCD1441"
+  },
+  {
+    "BWID": "IEWEBWC420_0000_0100",
+    "Label": "Enniscrone Beach",
+    "Location": "Sligo",
+    "Easting": 128040.00000000,
+    "Northing": 329830.00000000,
+    "Shape": "0xCE740000010C000000008042FF400000000098211441"
+  },
+  {
+    "BWID": "IEWEBWC420_0000_0200",
+    "Label": "Ross Beach, Killala",
+    "Location": "Mayo",
+    "Easting": 121932.00000000,
+    "Northing": 332113.00000000,
+    "Shape": "0xCE740000010C00000000C0C4FD400000000044451441"
+  },
+  {
+    "BWID": "IEWEBWC430_0000_0100",
+    "Label": "Streedagh Beach",
+    "Location": "Sligo",
+    "Easting": 163710.00000000,
+    "Northing": 350980.00000000,
+    "Shape": "0xCE740000010C00000000F0FB034100000000106C1541"
+  },
+  {
+    "BWID": "IEWEBWC450_0000_0100",
+    "Label": "Rosses Point Beach",
+    "Location": "Sligo",
+    "Easting": 162660.00000000,
+    "Northing": 340174.00000000,
+    "Shape": "0xCE740000010C0000000020DB03410000000038C31441"
+  },
+  {
+    "BWID": "IEWEBWC450_0000_0200",
+    "Label": "Dunmoran Beach",
+    "Location": "Sligo",
+    "Easting": 152670.00000000,
+    "Northing": 335240.00000000,
+    "Shape": "0xCE740000010C00000000F0A202410000000020761441"
+  },
+  {
+    "BWID": "IEWEBWL29_194_0100",
+    "Label": "Loughrea Lake",
+    "Location": "Galway",
+    "Easting": 162397.00000000,
+    "Northing": 215167.00000000,
+    "Shape": "0xCE740000010C00000000E8D2034100000000F8430A41"
+  },
+  {
+    "BWID": "IEWEBWT170_0700_0100",
+    "Label": "Grattan Road Beach",
+    "Location": "Galway",
+    "Easting": 128908.00000000,
+    "Northing": 223718.00000000,
+    "Shape": "0xCE740000010C00000000C078FF4000000000304F0B41"
+  },
+  {
+    "BWID": "IEWEBWT170_0700_0200",
+    "Label": "Ballyloughane Beach",
+    "Location": "Galway",
+    "Easting": 132104.00000000,
+    "Northing": 224573.00000000,
+    "Shape": "0xCE740000010C000000004020004100000000E8690B41"
+  },
+  {
+    "BWID": "IEWEBWT180_0100_0100",
+    "Label": "Céibh an Spidéil",
+    "Location": "Galway",
+    "Easting": 112610.00000000,
+    "Northing": 221910.00000000,
+    "Shape": "0xCE740000010C00000000207EFB4000000000B0160B41"
+  },
+  {
+    "BWID": "IEWEBWT270_0100_0100",
+    "Label": "Clifden Beach",
+    "Location": "Galway",
+    "Easting": 64130.00000000,
+    "Northing": 250270.00000000,
+    "Shape": "0xCE740000010C000000004050EF4000000000F08C0E41"
+  },
+  {
+    "BWID": "IESHBWC070_0000_0350",
+    "Label": "Seafield, Quilty",
+    "Location": "Clare",
+    "Easting": 99324.99997740,
+    "Northing": 173856.99997000,
+    "Shape": "0xCE740000010C00000000D03FF8400000000008390541"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0300",
+    "Label": "Carne Beach",
+    "Location": "Wexford",
+    "Easting": 312952.00002400,
+    "Northing": 106556.99997300,
+    "Shape": "0xCE740000010C00000000E019134100000000D003FA40"
+  },
+  {
+    "BWID": "IEWEBWC010_0000_0040",
+    "Label": "Aillebrack/Silverhill Beach",
+    "Location": "Galway",
+    "Easting": 57188.00000000,
+    "Northing": 243213.00000000,
+    "Shape": "0xCE740000010C801C5A647BECEB40C0EA73B568B00D41"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0220",
+    "Label": "Annestown",
+    "Location": "Waterford",
+    "Easting": 249906.00000000,
+    "Northing": 98792.00000000,
+    "Shape": "0xCE740000010C0000000090810E4100000000801EF840"
+  },
+  {
+    "BWID": "IESWBWC040_0000_0050",
+    "Label": "Ardnahinch",
+    "Location": "Cork",
+    "Easting": 198827.00000000,
+    "Northing": 66086.00000000,
+    "Shape": "0xCE740000010C0000000058450841000000006022F040"
+  },
+  {
+    "BWID": "IEEABWC140_0000_0150",
+    "Label": "Arklow South Beach",
+    "Location": "Wicklow",
+    "Easting": 325626.00000000,
+    "Northing": 172854.00000000,
+    "Shape": "0xCE740000010C00000000E8DF134100000000B0190541"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0270",
+    "Label": "Ballyhealy",
+    "Location": "Wexford",
+    "Easting": 301066.00000000,
+    "Northing": 104836.00000000,
+    "Shape": "0xCE740000010C0000000028601241000000004098F940"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0140",
+    "Label": "Ballyquin",
+    "Location": "Waterford",
+    "Easting": 220605.00000000,
+    "Northing": 80058.00000000,
+    "Shape": "0xCE740000010C00000000E8ED0A4100000000A08BF340"
+  },
+  {
+    "BWID": "IESWBWC140_0000_0100",
+    "Label": "Ballyrisode",
+    "Location": "Cork",
+    "Easting": 84717.00000000,
+    "Northing": 30044.00000000,
+    "Shape": "0xCE740000010C00000000D0AEF440000000000057DD40"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0180",
+    "Label": "Ballyvooney",
+    "Location": "Waterford",
+    "Easting": 238224.00000000,
+    "Northing": 97348.00000000,
+    "Shape": "0xCE740000010C0000000080140D410000000040C4F740"
+  },
+  {
+    "BWID": "IESHBWC020_0000_0200",
+    "Label": "Béal Bán",
+    "Location": "Kerry",
+    "Easting": 35431.00000000,
+    "Northing": 105906.00000000,
+    "Shape": "0xCE740000010C00000000E04CE1400000000020DBF940"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0210",
+    "Label": "Boatstrand",
+    "Location": "Waterford",
+    "Easting": 247394.00000000,
+    "Northing": 98364.00000000,
+    "Shape": "0xCE740000010C0000000010330E4100000000C003F840"
+  },
+  {
+    "BWID": "IESEBWT100_0100_0150",
+    "Label": "Booley Bay",
+    "Location": "Wexford",
+    "Easting": 274893.00000000,
+    "Northing": 105941.00000000,
+    "Shape": "0xCE740000010C0000000034C710410000000050DDF940"
+  },
+  {
+    "BWID": "IESWBWC140_0000_0200",
+    "Label": "Cadogans strand, Schull",
+    "Location": "Cork",
+    "Easting": 93503.00000000,
+    "Northing": 31908.00000000,
+    "Shape": "0xCE740000010C00000000F0D3F640000000000029DF40"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0360",
+    "Label": "Cahore",
+    "Location": "Wexford",
+    "Easting": 322285.00000000,
+    "Northing": 146632.00000000,
+    "Shape": "0xCE740000010C00000000B4AB13410000000040E60141"
+  },
+  {
+    "BWID": "IESWBWC230_0000_0500",
+    "Label": "Cúas Crom",
+    "Location": "Kerry",
+    "Easting": 44386.00000000,
+    "Northing": 81570.00000000,
+    "Shape": "0xCE740000010C80AD69DE43ACE54000A7E84813EAF340"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0250",
+    "Label": "Cullenstown",
+    "Location": "Wexford",
+    "Easting": 287497.00000000,
+    "Northing": 107873.00000000,
+    "Shape": "0xCE740000010C00000000248C1141000000001056FA40"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0150",
+    "Label": "Culletons Gap",
+    "Location": "Wexford",
+    "Easting": 311452.00000000,
+    "Northing": 126524.00000000,
+    "Shape": "0xCE740000010C000000007002134100000000C0E3FE40"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0120",
+    "Label": "Curragh",
+    "Location": "Waterford",
+    "Easting": 219955.00000000,
+    "Northing": 79304.00000000,
+    "Shape": "0xCE740000010C0000000098D90A4100000000805CF340"
+  },
+  {
+    "BWID": "IESHBWC040_0000_0280",
+    "Label": "Derrymore",
+    "Location": "Kerry",
+    "Easting": 73053.00000000,
+    "Northing": 111103.00000000,
+    "Shape": "0xCE740000010C00000000D0D5F14000000000F01FFB40"
+  },
+  {
+    "BWID": "IEWEBWC010_0000_0080",
+    "Label": "Dog's Bay, Roundstone",
+    "Location": "Galway",
+    "Easting": 69423.00000000,
+    "Northing": 238304.00000000,
+    "Shape": "0xCE740000010C00000000F0F2F0400000000000170D41"
+  },
+  {
+    "BWID": "IESWBWC160_0000_0100",
+    "Label": "Dooneen Pier",
+    "Location": "Cork",
+    "Easting": 80052.00000000,
+    "Northing": 36022.00000000,
+    "Shape": "0xCE740000010C00000000408BF34000000000C096E140"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0500",
+    "Label": "Dumhach",
+    "Location": "Galway",
+    "Easting": 55740.00000000,
+    "Northing": 264960.00000000,
+    "Shape": "0xCE740000010C000000008037EB4000000000002C1041"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0450",
+    "Label": "East End Inisbofin",
+    "Location": "Galway",
+    "Easting": 55203.00000000,
+    "Northing": 265878.00000000,
+    "Shape": "0xCE740000010C0000000060F4EA4000000000583A1041"
+  },
+  {
+    "BWID": "IESHBWR25_S012060_0100",
+    "Label": "Esker, Banagher",
+    "Location": "Galway",
+    "Easting": 197815.00000000,
+    "Northing": 216457.00000000,
+    "Shape": "0xCE740000010C00000000B825084100000000486C0A41"
+  },
+  {
+    "BWID": "IESWBWC140_0000_0050",
+    "Label": "Galley Cove",
+    "Location": "Cork",
+    "Easting": 78870.00000000,
+    "Northing": 24543.00000000,
+    "Shape": "0xCE740000010C000000006041F34000000000C0F7D740"
+  },
+  {
+    "BWID": "IESWBWC150_0000_0150",
+    "Label": "Garnish",
+    "Location": "Cork",
+    "Easting": 52195.00000000,
+    "Northing": 42602.00000000,
+    "Shape": "0xCE740000010C00000000607CE9400000000040CDE440"
+  },
+  {
+    "BWID": "IEWEBWC310_0000_0200",
+    "Label": "Glassilaun, Killary",
+    "Location": "Galway",
+    "Easting": 75731.00000000,
+    "Northing": 264402.00000000,
+    "Shape": "0xCE740000010C00000000307DF2400000000048231041"
+  },
+  {
+    "BWID": "IESWBWC020_0000_0400",
+    "Label": "Goat Island",
+    "Location": "Waterford",
+    "Easting": 216459.00000000,
+    "Northing": 77017.00000000,
+    "Shape": "0xCE740000010C00000000586C0A410000000090CDF240"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0240",
+    "Label": "Grange",
+    "Location": "Wexford",
+    "Easting": 280134.00000000,
+    "Northing": 105744.00000000,
+    "Shape": "0xCE740000010C00000000181911410000000000D1F940"
+  },
+  {
+    "BWID": "IESEBWC110_0000_0040",
+    "Label": "Guillamene",
+    "Location": "Waterford",
+    "Easting": 257218.00000000,
+    "Northing": 99419.00000000,
+    "Shape": "0xCE740000010C0000000010660F4100000000B045F840"
+  },
+  {
+    "BWID": "IEEABWC090_0000_0350",
+    "Label": "Half Moon",
+    "Location": "Dublin",
+    "Easting": 322363.00000000,
+    "Northing": 233864.00000000,
+    "Shape": "0xCE740000010C00000000ECAC134100000000408C0C41"
+  },
+  {
+    "BWID": "IESWBWC050_0000_0200",
+    "Label": "Inch",
+    "Location": "Cork",
+    "Easting": 187686.00000000,
+    "Northing": 60321.00000000,
+    "Shape": "0xCE740000010C0000000030E90641000000002074ED40"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0230",
+    "Label": "Kilfarrassey",
+    "Location": "Waterford",
+    "Easting": 252665.00000000,
+    "Northing": 98187.00000000,
+    "Shape": "0xCE740000010C00000000C8D70E4100000000B0F8F740"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0260",
+    "Label": "Kilmore Quay Small Beach",
+    "Location": "Wexford",
+    "Easting": 296685.00000000,
+    "Northing": 103322.00000000,
+    "Shape": "0xCE740000010C00000000B41B124100000000A039F940"
+  },
+  {
+    "BWID": "IEWEBWC260_0000_0100",
+    "Label": "Mannin Bay, Ballyconneely",
+    "Location": "Galway",
+    "Easting": 62928.00000000,
+    "Northing": 245583.00000000,
+    "Shape": "0xCE740000010C0000000000BAEE400000000078FA0D41"
+  },
+  {
+    "BWID": "IEEABWC020_0000_0750",
+    "Label": "Mornington",
+    "Location": "Meath",
+    "Easting": 316028.00000000,
+    "Northing": 275763.00000000,
+    "Shape": "0xCE740000010C00000000F049134100000000CCD41041"
+  },
+  {
+    "BWID": "IESEBWC110_0000_0020",
+    "Label": "Newtown Cove",
+    "Location": "Waterford",
+    "Easting": 257125.00000000,
+    "Northing": 99304.00000000,
+    "Shape": "0xCE740000010C0000000028630F4100000000803EF840"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0340",
+    "Label": "Old Bawn",
+    "Location": "Wexford",
+    "Easting": 322001.00000000,
+    "Northing": 145512.00000000,
+    "Shape": "0xCE740000010C0000000044A713410000000040C30141"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0600",
+    "Label": "Omey Island Strand",
+    "Location": "Galway",
+    "Easting": 57563.00000000,
+    "Northing": 256064.00000000,
+    "Shape": "0xCE740000010C00000000601BEC400000000000420F41"
+  },
+  {
+    "BWID": "IESWBWT070_0100_0200",
+    "Label": "Oysterhaven",
+    "Location": "Cork",
+    "Easting": 169732.00000000,
+    "Northing": 50024.00000000,
+    "Shape": "0xCE740000010C0000000020B8044100000000006DE840"
+  },
+  {
+    "BWID": "IESWBWC010_0000_0200",
+    "Label": "Red Strand",
+    "Location": "Cork",
+    "Easting": 135751.00000000,
+    "Northing": 33070.00000000,
+    "Shape": "0xCE740000010C000000003892004100000000C025E040"
+  },
+  {
+    "BWID": "IEWEBWC300_0000_0100",
+    "Label": "Renvyle",
+    "Location": "Galway",
+    "Easting": 68690.00002230,
+    "Northing": 263730.00003900,
+    "Shape": "0xCE740000010C0000000020C5F04000000000C8181041"
+  },
+  {
+    "BWID": "IESWBWC020_0000_0050",
+    "Label": "Ring (Greenlands Strand)",
+    "Location": "Cork",
+    "Easting": 207854.00000000,
+    "Northing": 71208.00000000,
+    "Shape": "0xCE740000010C00000000705F0941000000008062F140"
+  },
+  {
+    "BWID": "IESWBWC010_0000_0300",
+    "Label": "Rocky Bay",
+    "Location": "Cork",
+    "Easting": 177201.00000000,
+    "Northing": 53491.00000000,
+    "Shape": "0xCE740000010C0000000088A1054100000000601EEA40"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0050",
+    "Label": "St Helens Bay",
+    "Location": "Wexford",
+    "Easting": 314618.00000000,
+    "Northing": 110180.00000000,
+    "Shape": "0xCE740000010C00000000E83313410000000040E6FA40"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0160",
+    "Label": "Stradbally",
+    "Location": "Waterford",
+    "Easting": 237005.00000000,
+    "Northing": 96820.00000000,
+    "Shape": "0xCE740000010C0000000068EE0C410000000040A3F740"
+  },
+  {
+    "BWID": "IEWEBWC010_0000_0280",
+    "Label": "Trá Poll na gCaorach Inis Oirr",
+    "Location": "Galway",
+    "Easting": 99002.00000000,
+    "Northing": 201566.00000000,
+    "Shape": "0xCE740000010C00000000A02BF84000000000F09A0841"
+  },
+  {
+    "BWID": "IESWBWC200_0000_0300",
+    "Label": "Waterville Town Beach",
+    "Location": "Kerry",
+    "Easting": 50157.00000000,
+    "Northing": 66132.00000000,
+    "Shape": "0xCE740000010C00000000A07DE840000000004025F040"
+  },
+  {
+    "BWID": "IESWBWC020_0000_0350",
+    "Label": "Whiting Bay",
+    "Location": "Waterford",
+    "Easting": 215776.00000000,
+    "Northing": 77714.00000000,
+    "Shape": "0xCE740000010C0000000000570A410000000020F9F240"
+  },
+  {
+    "BWID": "IESEBWT100_0100_0020",
+    "Label": "Woodstown",
+    "Location": "Waterford",
+    "Easting": 269596.00000000,
+    "Northing": 104798.00000000,
+    "Shape": "0xCE740000010C000000007074104100000000E095F940"
+  },
+  {
+    "BWID": "IEWEBWC200_0000_0050",
+    "Label": "An Trá Mór, Gorumna Island",
+    "Location": "Galway",
+    "Easting": 90400.00000000,
+    "Northing": 224340.00000000,
+    "Shape": "0xCE740000010C000000000012F64000000000A0620B41"
+  },
+  {
+    "BWID": "IESWBWC140_0000_0300",
+    "Label": "Silver Strand, Sherkin Island",
+    "Location": "Cork",
+    "Easting": 101058.63200000,
+    "Northing": 25431.17000000,
+    "Shape": "0xCE740000010C0010E9B72AACF840001CEBE2A6D5D840"
+  },
+  {
+    "BWID": "IESWBWC100_0000_0150",
+    "Label": "Inchydoney East Beach",
+    "Location": "Cork",
+    "Easting": 140510.00000000,
+    "Northing": 38630.00000000,
+    "Shape": "0xCE740000010C00000000F026014100000000C0DCE240"
+  },
+  {
+    "BWID": "IEEABWC090_0000_0320",
+    "Label": "Shelley Banks",
+    "Location": "Dublin",
+    "Easting": 321134.52100000,
+    "Northing": 233579.12200000,
+    "Shape": "0xCE740000010C20068115BA991341C0CCCCCC58830C41"
+  },
+  {
+    "BWID": "IEEABWC090_0000_0360",
+    "Label": "North Bull Wall",
+    "Location": "Dublin",
+    "Easting": 322276.10900000,
+    "Northing": 235061.97400000,
+    "Shape": "0xCE740000010C30B29D6F90AB134100000000B0B10C41"
+  },
+  {
+    "BWID": "IEEABWC100_0000_0160",
+    "Label": "Kilcoole",
+    "Location": "Wicklow",
+    "Easting": 331293.00000000,
+    "Northing": 207955.00000000,
+    "Shape": "0xCE740000010C00000000743814410000000098620941"
+  },
+  {
+    "BWID": "IEEABWC100_0000_0120",
+    "Label": "Wicklow Harbour Bathing Area",
+    "Location": "Wicklow",
+    "Easting": 331802.46100000,
+    "Northing": 194104.94100000,
+    "Shape": "0xCE740000010C90CB7FC86B401441402EFF21C8B10741"
+  },
+  {
+    "BWID": "IEEABWC100_0000_0140",
+    "Label": "Murrough",
+    "Location": "Wicklow",
+    "Easting": 331199.00000000,
+    "Northing": 195212.00000000,
+    "Shape": "0xCE740000010C00000000FC3614410000000060D40741"
+  },
+  {
+    "BWID": "IEEABWC100_0000_0350",
+    "Label": "South of Bray Harbour",
+    "Location": "Wicklow",
+    "Easting": 327051.00000000,
+    "Northing": 219008.00000000,
+    "Shape": "0xCE740000010C000000002CF613410000000000BC0A41"
+  },
+  {
+    "BWID": "IESHBWC060_0000_0150",
+    "Label": "Littor",
+    "Location": "Kerry",
+    "Easting": 92872.93300000,
+    "Northing": 148127.18200000,
+    "Shape": "0xCE740000010C00022B87F4ACF64040211F74F9140241"
+  },
+  {
+    "BWID": "IEEABWC020_0000_0100",
+    "Label": "Donabate, Balcarrick Beach",
+    "Location": "Dublin",
+    "Easting": 325151.00000000,
+    "Northing": 249004.00000000,
+    "Shape": "0xCE740000010C000000007CD813410000000060650E41"
+  },
+  {
+    "BWID": "IEEABWC020_0000_0200",
+    "Label": "Portrane, the Brook Beach",
+    "Location": "Dublin",
+    "Easting": 325664.00000000,
+    "Northing": 251104.00000000,
+    "Shape": "0xCE740000010C0000000080E013410000000000A70E41"
+  },
+  {
+    "BWID": "IEEABWC020_0000_0300",
+    "Label": "Rush, South Beach",
+    "Location": "Dublin",
+    "Easting": 326414.00000000,
+    "Northing": 253372.00000000,
+    "Shape": "0xCE740000010C0000000038EC134100000000E0ED0E41"
+  },
+  {
+    "BWID": "IEEABWC020_0000_0350",
+    "Label": "Rush, North Beach",
+    "Location": "Dublin",
+    "Easting": 327200.00010000,
+    "Northing": 254600.00000000,
+    "Shape": "0xCE740000010CE0361A0080F813410000000040140F41"
+  },
+  {
+    "BWID": "IEEABWC020_0000_0400",
+    "Label": "Loughshinny Beach",
+    "Location": "Dublin",
+    "Easting": 327263.00000000,
+    "Northing": 256842.00000000,
+    "Shape": "0xCE740000010C000000007CF9134100000000505A0F41"
+  },
+  {
+    "BWID": "IEEABWC020_0000_0500",
+    "Label": "Skerries, South Beach",
+    "Location": "Dublin",
+    "Easting": 325700.00000000,
+    "Northing": 260845.00000000,
+    "Shape": "0xCE740000010C0000000010E113410000000068D70F41"
+  },
+  {
+    "BWID": "IEEABWC020_0000_0600",
+    "Label": "Balbriggan, Front Strand Beach",
+    "Location": "Dublin",
+    "Easting": 320340.00000000,
+    "Northing": 264059.00000000,
+    "Shape": "0xCE740000010C00000000508D134100000000EC1D1041"
+  },
+  {
+    "BWID": "IEEABWC070_0000_0100",
+    "Label": "Sutton, Burrow Beach",
+    "Location": "Dublin",
+    "Easting": 326648.00000000,
+    "Northing": 239773.00000000,
+    "Shape": "0xCE740000010C00000000E0EF134100000000E8440D41"
+  },
+  {
+    "BWID": "IEEABWC070_0000_0200",
+    "Label": "Portmarnock, Velvet Strand Beach",
+    "Location": "Dublin",
+    "Easting": 324873.00000000,
+    "Northing": 244142.00000000,
+    "Shape": "0xCE740000010C0000000024D413410000000070CD0D41"
+  },
+  {
+    "BWID": "IEEABWC070_0000_0300",
+    "Label": "Malahide Beach",
+    "Location": "Dublin",
+    "Easting": 324038.00000000,
+    "Northing": 246133.00000000,
+    "Shape": "0xCE740000010C0000000018C7134100000000A80B0E41"
+  },
+  {
+    "BWID": "IEEABWC070_0000_0500",
+    "Label": "Claremont Beach",
+    "Location": "Dublin",
+    "Easting": 328014.01370000,
+    "Northing": 239497.15570000,
+    "Shape": "0xCE740000010C705F070E3805144140A4DF3E493C0D41"
+  },
+  {
+    "BWID": "IEEABWC090_0000_0100",
+    "Label": "Seapoint",
+    "Location": "Dublin",
+    "Easting": 322823.00000000,
+    "Northing": 228959.00000000,
+    "Shape": "0xCE740000010C000000001CB4134100000000F8F20B41"
+  },
+  {
+    "BWID": "IEEABWC100_0000_0400",
+    "Label": "Killiney",
+    "Location": "Dublin",
+    "Easting": 326088.00000000,
+    "Northing": 224621.00000000,
+    "Shape": "0xCE740000010C0000000020E7134100000000686B0B41"
+  },
+  {
+    "BWID": "IEEABWC090_0000_0050",
+    "Label": "Sandycove Beach",
+    "Location": "Dublin",
+    "Easting": 325774.00000000,
+    "Northing": 228110.00000000,
+    "Shape": "0xCE740000010C0000000038E213410000000070D80B41"
+  },
+  {
+    "BWID": "IEEABWC100_0000_0450",
+    "Label": "White Rock Beach",
+    "Location": "Dublin",
+    "Easting": 326379.00000000,
+    "Northing": 225608.00000000,
+    "Shape": "0xCE740000010C00000000ACEB134100000000408A0B41"
+  },
+  {
+    "BWID": "IEEABWC090_0000_0040",
+    "Label": "Forty Foot Bathing Place",
+    "Location": "Dublin",
+    "Easting": 325821.00000000,
+    "Northing": 228214.00000000,
+    "Shape": "0xCE740000010C00000000F4E2134100000000B0DB0B41"
+  },
+  {
+    "BWID": "IESHBWC060_0000_0050",
+    "Label": "Carrigaholt",
+    "Location": "Clare",
+    "Easting": 84471.00000000,
+    "Northing": 152117.00000000,
+    "Shape": "0xCE740000010C00000000709FF44000000000A8910241"
+  },
+  {
+    "BWID": "IESHBWC070_0000_0330",
+    "Label": "Quilty",
+    "Location": "Clare",
+    "Easting": 101936.00000000,
+    "Northing": 175160.00000000,
+    "Shape": "0xCE740000010C0000000000E3F84000000000C0610541"
+  },
+  {
+    "BWID": "IESEBWC050_0000_0235",
+    "Label": "Baginbun",
+    "Location": "Wexford",
+    "Easting": 280133.00000000,
+    "Northing": 103300.00000000,
+    "Shape": "0xCE740000010C0000000014191141000000004038F940"
+  },
+  {
+    "BWID": "IESWBWT230_0200_0100",
+    "Label": "Cromane",
+    "Location": "Kerry",
+    "Easting": 69717.00000000,
+    "Northing": 97428.00000000,
+    "Shape": "0xCE740000010C000000005005F1400000000040C9F740"
+  },
+  {
+    "BWID": "IESWBWC200_0000_0250",
+    "Label": "Reenroe",
+    "Location": "Kerry",
+    "Easting": 46269.00000000,
+    "Northing": 68018.00000000,
+    "Shape": "0xCE740000010C00000000A097E64000000000209BF040"
+  },
+  {
+    "BWID": "IEWEBWC190_0000_0100",
+    "Label": "Trá na Reilige, An Cheathrú Rua",
+    "Location": "Galway",
+    "Easting": 94660.00000000,
+    "Northing": 223262.00000000,
+    "Shape": "0xCE740000010C00000000401CF74000000000F0400B41"
+  },
+  {
+    "BWID": "IEEABWC140_0000_0130",
+    "Label": "The Cove Arklow",
+    "Location": "Wicklow",
+    "Easting": 325208.00000000,
+    "Northing": 171567.00000000,
+    "Shape": "0xCE740000010C0000000060D913410000000078F10441"
+  },
+  {
+    "BWID": "IEEABWC100_0000_0220",
+    "Label": "The Cove Greystones",
+    "Location": "Wicklow",
+    "Easting": 329670.48680800,
+    "Northing": 212661.19073700,
+    "Shape": "0xCE740000010C807CD0F3191F1441004B5986A9F50941"
+  },
+  {
+    "BWID": "IESEBWR14B013514_0100",
+    "Label": "River Barrow Clashganny",
+    "Location": "Carlow",
+    "Easting": 273627.00000000,
+    "Northing": 146111.00000000,
+    "Shape": "0xCE740000010C000000006CB3104100000000F8D50141"
+  },
+  {
+    "BWID": "IESEBWR14B012820_0100",
+    "Label": "River Barrow Bagenalstown",
+    "Location": "Carlow",
+    "Easting": 270705.00000000,
+    "Northing": 162319.00000000,
+    "Shape": "0xCE740000010C00000000C48510410000000078D00341"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0030",
+    "Label": "Portacloy Beach",
+    "Location": "Mayo",
+    "Easting": 84055.00000000,
+    "Northing": 344027.00000000,
+    "Shape": "0xCE740000010C000000007085F440000000006CFF1441"
+  },
+  {
+    "BWID": "IEWEBWC360_0000_0050",
+    "Label": "Srah Beach",
+    "Location": "Mayo",
+    "Easting": 72262.00000000,
+    "Northing": 326559.00000000,
+    "Shape": "0xCE740000010C0000000060A4F140000000007CEE1341"
+  },
+  {
+    "BWID": "IEWEBWC360_0000_0250",
+    "Label": "Termon Beach",
+    "Location": "Mayo",
+    "Easting": 63222.00000000,
+    "Northing": 320256.00000000,
+    "Shape": "0xCE740000010C00000000C0DEEE4000000000008C1341"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0050",
+    "Label": "Cross Beach, Belmullet",
+    "Location": "Mayo",
+    "Easting": 64050.00000000,
+    "Northing": 330725.00000000,
+    "Shape": "0xCE740000010C000000004046EF4000000000942F1441"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0360",
+    "Label": "Tránaun Beach, Inishturk",
+    "Location": "Mayo",
+    "Easting": 61920.00000000,
+    "Northing": 274730.00000000,
+    "Shape": "0xCE740000010C00000000003CEE4000000000A8C41041"
+  },
+  {
+    "BWID": "IESWBWC140_0000_0400",
+    "Label": "Oileán Chléire",
+    "Location": "Cork",
+    "Easting": 95724.10000000,
+    "Northing": 21216.14000000,
+    "Shape": "0xCE740000010C80999999C15EF7400090C2F508B8D440"
+  },
+  {
+    "BWID": "IESWBWC040_0000_0030",
+    "Label": "Ballynamona Strand",
+    "Location": "Cork",
+    "Easting": 198649.58000000,
+    "Northing": 65705.15000000,
+    "Shape": "0xCE740000010C400AD7A3CC3F084180666666920AF040"
+  },
+  {
+    "BWID": "IESEBWC010_0000_0070",
+    "Label": "Rosslare Harbour",
+    "Location": "Wexford",
+    "Easting": 314043.00000000,
+    "Northing": 112313.00000000,
+    "Shape": "0xCE740000010C00000000EC2A134100000000906BFB40"
+  },
+  {
+    "BWID": "IESHBWL25_191a_0190",
+    "Label": "Dromineer Beach\n",
+    "Location": "Tipperary",
+    "Easting": 181236.50200000,
+    "Northing": 185991.07900000,
+    "Shape": "0xCE740000010C80931804A41F064180C0CAA138B40641"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0380",
+    "Label": "Tallaghbawn (White Strand) Louisburgh",
+    "Location": "Mayo",
+    "Easting": 73766.00000000,
+    "Northing": 270825.00000000,
+    "Shape": "0xCE740000010C000000006002F24000000000A4871041"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0390",
+    "Label": "Silver Strand, Louisburgh",
+    "Location": "Mayo",
+    "Easting": 75149.00000000,
+    "Northing": 268050.00000000,
+    "Shape": "0xCE740000010C00000000D058F24000000000485C1041"
+  },
+  {
+    "BWID": "IEWEBWC250_0000_0370",
+    "Label": "Cross Beach, Louisburgh",
+    "Location": "Mayo",
+    "Easting": 73760.00000000,
+    "Northing": 274540.00000000,
+    "Shape": "0xCE740000010C000000000002F24000000000B0C11041"
+  },
+  {
+    "BWID": "IEEABWC020_0000_0650",
+    "Label": "Gormanston Beach",
+    "Location": "Meath",
+    "Easting": 318400.00000000,
+    "Northing": 267200.00000000,
+    "Shape": "0xCE740000010C00000000006F134100000000004F1041"
+  },
+  {
+    "BWID": "IEEABWC090_0000_0060",
+    "Label": "Dun Laoghaire Baths",
+    "Location": "Dublin",
+    "Easting": 324914.00000000,
+    "Northing": 228411.00000000,
+    "Shape": "0xCE740000010C00000000C8D4134100000000D8E10B41"
+  },
+  {
+    "BWID": "IENBBWL06_56_0200",
+    "Label": "Lough Muckno Bathing Area\r\n",
+    "Location": "Monaghan",
+    "Easting": 283162.00000000,
+    "Northing": 319720.00000000,
+    "Shape": "0xCE740000010C000000006848114100000000A0831341"
+  },
+  {
+    "BWID": "IENBBWL06_56_0300",
+    "Label": "Lough Muckno Water Sports Area",
+    "Location": "Monaghan",
+    "Easting": 283302.00000000,
+    "Northing": 319401.00000000,
+    "Shape": "0xCE740000010C00000000984A114100000000A47E1341"
+  },
+  {
+    "BWID": "IENWBWL36_466_0100",
+    "Label": "Greaghlone Lake",
+    "Location": "Monaghan",
+    "Easting": 275636.00000000,
+    "Northing": 303008.00000000,
+    "Shape": "0xCE740000010C00000000D0D2104100000000807E1241"
+  },
+  {
+    "BWID": "IENBBWL06_182_0100",
+    "Label": "Creevy lake",
+    "Location": "Monaghan",
+    "Easting": 283077.00000000,
+    "Northing": 307066.00000000,
+    "Shape": "0xCE740000010C000000001447114100000000E8BD1241"
+  },
+  {
+    "BWID": "IENBBWL03_102_0100",
+    "Label": "Emy Lough",
+    "Location": "Monaghan",
+    "Easting": 269215.00000000,
+    "Northing": 343468.00000000,
+    "Shape": "0xCE740000010C000000007C6E104100000000B0F61441"
+  },
+  {
+    "BWID": "IENWBWL36_267_0100",
+    "Label": "Hollywood Lake",
+    "Location": "Monaghan",
+    "Easting": 260812.00000000,
+    "Northing": 335626.00000000,
+    "Shape": "0xCE740000010C0000000060D60F4100000000287C1441"
+  },
+  {
+    "BWID": "IENWBWL36_525a_0100",
+    "Label": "Halton's River (Dromore Lake System)",
+    "Location": "Monaghan",
+    "Easting": 259884.00000000,
+    "Northing": 315257.00000000,
+    "Shape": "0xCE740000010C0000000060B90F4100000000E43D1341"
+  },
+  {
+    "BWID": "IENWBWL36_457_0100",
+    "Label": "Gortnawinney lake",
+    "Location": "Monaghan",
+    "Easting": 251370.00000000,
+    "Northing": 328454.00000000,
+    "Shape": "0xCE740000010C0000000050AF0E4100000000180C1441"
+  },
+  {
+    "BWID": "IENBBWL06_56_0100",
+    "Label": "Lough Muckno - Black Island Point",
+    "Location": "Monaghan",
+    "Easting": 283409.00000000,
+    "Northing": 319792.00000000,
+    "Shape": "0xCE740000010C00000000444C114100000000C0841341"
+  },
+  {
+    "BWID": "IENWBWL36_607_0100",
+    "Label": "Lough Major - the beach",
+    "Location": "Monaghan",
+    "Easting": 272322.00000000,
+    "Northing": 320596.00000000,
+    "Shape": "0xCE740000010C00000000089F10410000000050911341"
+  },
+  {
+    "BWID": "IEWEBWC360_0000_0500",
+    "Label": "Shore Road Beach ",
+    "Location": "Mayo",
+    "Easting": 70208.00000000,
+    "Northing": 331649.00000000,
+    "Shape": "0xCE740000010C000000000024F14000000000043E1441"
+  }
+]
